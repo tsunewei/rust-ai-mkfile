@@ -1,8 +1,6 @@
 use axum::{routing::get, Json, Router};
 use serde_json::{json, Value};
 
-mod 
-
 #[tokio::main]
 async fn main() {
     let app = Router::new().route("/api/hello", get(hello));
